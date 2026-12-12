@@ -1,0 +1,27 @@
+
+19. Printing statistics.
+
+=== sha256_pipeline_naive ===
+
+   Number of wires:             262065
+   Number of wire bits:         407118
+   Number of public wires:         330
+   Number of public wire bits:  115623
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             378793
+     $_ANDNOT_                   55950
+     $_AND_                       8838
+     $_DFF_P_                   106112
+     $_MUX_                       4096
+     $_NAND_                      9586
+     $_NOR_                      31752
+     $_NOT_                      16130
+     $_ORNOT_                     5279
+     $_OR_                       34276
+     $_SDFF_PP0_                   130
+     $_XNOR_                     46190
+     $_XOR_                      60454
+
+# yosys 0.33, top=sha256_pipeline_naive lib=generic params='', 140 s

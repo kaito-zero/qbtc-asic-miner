@@ -1,0 +1,22 @@
+# nextpnr-ecp5 0.6, LFE5U-85F-6 CABGA381, netlists from yosys 0.33 synth_ecp5 (2026-12-10)
+#
+# Iterative engine, 1 core - placed AND routed (timing target 110 MHz):
+Info:     Total LUT4s:      3654/83640     4%
+Info:         logic LUTs:   2942/83640     3%
+Info:         carry LUTs:    616/83640     0%
+Info:      Total DFFs:      4837/83640     5%
+#   after placement (estimate):
+Info: Max frequency for clock '$glbnet$clk_25mhz$TRELLIS_IO_IN': 62.66 MHz (FAIL at 110.01 MHz)
+#   after routing (final):
+Warning: Max frequency for clock '$glbnet$clk_25mhz$TRELLIS_IO_IN': 79.11 MHz (FAIL at 110.01 MHz)
+#
+# Pipelined engine, 1 core - placed, routing NOT finished (timing target 80 MHz):
+Info:     Total LUT4s:     66912/83640    80%
+Info:         logic LUTs:  53264/83640    63%
+Info:         carry LUTs:  13552/83640    16%
+Info:      Total DFFs:     56365/83640    67%
+Info: SA placement time 791.79s
+#   after placement (estimate):
+Info: Max frequency for clock '$glbnet$clk_25mhz$TRELLIS_IO_IN': 28.41 MHz (FAIL at 80.00 MHz)
+#   routing was stopped by the 40 minute limit of the run; last router status line (overused wires in column 6):
+Info:    1280000 |   516311     745438 |  543   457 |     40211|       2.62    1465.24|

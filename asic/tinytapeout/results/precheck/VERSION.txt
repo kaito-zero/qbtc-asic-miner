@@ -1,0 +1,2 @@
+tt-support-tools a329b99 (main, 2026-12-10), precheck/precheck.py --tech sky130A
+GDS: tt_submission/tt_um_kaito_qbtc_miner.gds from LibreLane run x2

@@ -1,0 +1,155 @@
+
+20. Printing statistics.
+
+=== miner_core ===
+
+   Number of wires:             224609
+   Number of wire bits:         303188
+   Number of public wires:         765
+   Number of public wire bits:   56590
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             287311
+     sky130_fd_sc_hd__a2111oi_0      8
+     sky130_fd_sc_hd__a211o_1       55
+     sky130_fd_sc_hd__a211oi_1     238
+     sky130_fd_sc_hd__a211oi_2      14
+     sky130_fd_sc_hd__a211oi_4       1
+     sky130_fd_sc_hd__a21bo_1        1
+     sky130_fd_sc_hd__a21bo_2        5
+     sky130_fd_sc_hd__a21boi_0    2081
+     sky130_fd_sc_hd__a21boi_1     417
+     sky130_fd_sc_hd__a21boi_2      23
+     sky130_fd_sc_hd__a21o_1      3939
+     sky130_fd_sc_hd__a21oi_1    11463
+     sky130_fd_sc_hd__a21oi_2      152
+     sky130_fd_sc_hd__a21oi_4       36
+     sky130_fd_sc_hd__a221o_1        3
+     sky130_fd_sc_hd__a221oi_1      27
+     sky130_fd_sc_hd__a221oi_2       1
+     sky130_fd_sc_hd__a221oi_4       2
+     sky130_fd_sc_hd__a22o_1        88
+     sky130_fd_sc_hd__a22oi_1       66
+     sky130_fd_sc_hd__a22oi_2        1
+     sky130_fd_sc_hd__a311oi_1      56
+     sky130_fd_sc_hd__a311oi_2       4
+     sky130_fd_sc_hd__a31o_1         4
+     sky130_fd_sc_hd__a31o_2        86
+     sky130_fd_sc_hd__a31oi_1     1168
+     sky130_fd_sc_hd__a31oi_2       17
+     sky130_fd_sc_hd__a31oi_4        3
+     sky130_fd_sc_hd__a32oi_1        2
+     sky130_fd_sc_hd__a41o_1        18
+     sky130_fd_sc_hd__a41oi_1       62
+     sky130_fd_sc_hd__a41oi_2        7
+     sky130_fd_sc_hd__and2_0        69
+     sky130_fd_sc_hd__and2_1        25
+     sky130_fd_sc_hd__and3_1       960
+     sky130_fd_sc_hd__and3b_1       12
+     sky130_fd_sc_hd__buf_1          7
+     sky130_fd_sc_hd__buf_2         13
+     sky130_fd_sc_hd__clkbuf_1     429
+     sky130_fd_sc_hd__dfxtp_1    55014
+     sky130_fd_sc_hd__inv_1      24874
+     sky130_fd_sc_hd__inv_2        116
+     sky130_fd_sc_hd__lpflow_clkbufkapwr_1    794
+     sky130_fd_sc_hd__lpflow_clkinvkapwr_1     13
+     sky130_fd_sc_hd__lpflow_inputiso0n_1   1920
+     sky130_fd_sc_hd__lpflow_inputiso0p_1      4
+     sky130_fd_sc_hd__lpflow_inputiso1p_1    133
+     sky130_fd_sc_hd__lpflow_isobufsrc_1   1318
+     sky130_fd_sc_hd__lpflow_isobufsrc_2      1
+     sky130_fd_sc_hd__maj3_1      6051
+     sky130_fd_sc_hd__maj3_2        14
+     sky130_fd_sc_hd__mux2_1         2
+     sky130_fd_sc_hd__mux2_2       960
+     sky130_fd_sc_hd__mux2_4         1
+     sky130_fd_sc_hd__mux2i_1      941
+     sky130_fd_sc_hd__nand2_1    54991
+     sky130_fd_sc_hd__nand2_2       30
+     sky130_fd_sc_hd__nand2_4        1
+     sky130_fd_sc_hd__nand2b_1     166
+     sky130_fd_sc_hd__nand3_1    16682
+     sky130_fd_sc_hd__nand3_2       80
+     sky130_fd_sc_hd__nand3_4        4
+     sky130_fd_sc_hd__nand3b_1    1519
+     sky130_fd_sc_hd__nand3b_2      13
+     sky130_fd_sc_hd__nand3b_4       9
+     sky130_fd_sc_hd__nand4_1     3260
+     sky130_fd_sc_hd__nand4_2       24
+     sky130_fd_sc_hd__nand4_4        2
+     sky130_fd_sc_hd__nor2_1     25465
+     sky130_fd_sc_hd__nor2_2        57
+     sky130_fd_sc_hd__nor2_4         1
+     sky130_fd_sc_hd__nor2b_1        3
+     sky130_fd_sc_hd__nor3_1      1373
+     sky130_fd_sc_hd__nor3_2        14
+     sky130_fd_sc_hd__nor3_4         2
+     sky130_fd_sc_hd__nor3b_1      160
+     sky130_fd_sc_hd__nor3b_2        4
+     sky130_fd_sc_hd__nor4_1       221
+     sky130_fd_sc_hd__nor4_2        14
+     sky130_fd_sc_hd__nor4b_1       23
+     sky130_fd_sc_hd__nor4b_2        1
+     sky130_fd_sc_hd__o2111a_1     132
+     sky130_fd_sc_hd__o2111ai_1    134
+     sky130_fd_sc_hd__o2111ai_2     29
+     sky130_fd_sc_hd__o211a_1      228
+     sky130_fd_sc_hd__o211a_2        1
+     sky130_fd_sc_hd__o211ai_1    1078
+     sky130_fd_sc_hd__o211ai_2      35
+     sky130_fd_sc_hd__o211ai_4       5
+     sky130_fd_sc_hd__o21a_1      1068
+     sky130_fd_sc_hd__o21ai_0    11785
+     sky130_fd_sc_hd__o21ai_1     1550
+     sky130_fd_sc_hd__o21ai_2      128
+     sky130_fd_sc_hd__o21ai_4       10
+     sky130_fd_sc_hd__o21ba_2       19
+     sky130_fd_sc_hd__o21bai_1    1706
+     sky130_fd_sc_hd__o21bai_2      43
+     sky130_fd_sc_hd__o21bai_4       4
+     sky130_fd_sc_hd__o221a_1        1
+     sky130_fd_sc_hd__o221a_2       54
+     sky130_fd_sc_hd__o221ai_1     271
+     sky130_fd_sc_hd__o221ai_2       2
+     sky130_fd_sc_hd__o22ai_1      471
+     sky130_fd_sc_hd__o22ai_2        8
+     sky130_fd_sc_hd__o2bb2ai_1    222
+     sky130_fd_sc_hd__o2bb2ai_2      1
+     sky130_fd_sc_hd__o311a_1       38
+     sky130_fd_sc_hd__o311ai_0      47
+     sky130_fd_sc_hd__o311ai_1      24
+     sky130_fd_sc_hd__o311ai_2       1
+     sky130_fd_sc_hd__o311ai_4       1
+     sky130_fd_sc_hd__o31a_1        16
+     sky130_fd_sc_hd__o31ai_1      198
+     sky130_fd_sc_hd__o31ai_2       18
+     sky130_fd_sc_hd__o31ai_4        4
+     sky130_fd_sc_hd__o41a_1         1
+     sky130_fd_sc_hd__o41ai_1       48
+     sky130_fd_sc_hd__o41ai_2       16
+     sky130_fd_sc_hd__o41ai_4        2
+     sky130_fd_sc_hd__or2_0        103
+     sky130_fd_sc_hd__or2_1        467
+     sky130_fd_sc_hd__or2_2       3465
+     sky130_fd_sc_hd__or2_4          2
+     sky130_fd_sc_hd__or3_1        210
+     sky130_fd_sc_hd__or3b_2         1
+     sky130_fd_sc_hd__or3b_4         1
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__or4_4          1
+     sky130_fd_sc_hd__xnor2_1    20500
+     sky130_fd_sc_hd__xnor2_2       75
+     sky130_fd_sc_hd__xnor3_1     2037
+     sky130_fd_sc_hd__xnor3_2        1
+     sky130_fd_sc_hd__xor2_1     23080
+     sky130_fd_sc_hd__xor2_2        10
+     sky130_fd_sc_hd__xor3_1       120
+
+   Chip area for module '\miner_core': 2434882.745600
+
+# longest register-to-register logic delay (ABC stime, pre-layout, no wire load): 3898.08 ps
+# Start-point = pi14999 (\u_pipe.g_b2[57].q_st [103]).  End-point = po4477 ($auto$maccmap.cc:240:synth$83461.Y [23]).
+# recipe=speed (delay target 2000 ps)
+# yosys 0.33, top=miner_core lib=sky130_fd_sc_hd__tt_025C_1v80 params='', 149 s

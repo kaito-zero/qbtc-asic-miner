@@ -1,0 +1,9 @@
+{
+  "//": "UNTESTED DRAFT - written without access to LibreLane. Start with a relaxed clock and low density, then tighten using the reported slack.",
+  "DESIGN_NAME": "qbtc_asic_pipe",
+  "VERILOG_FILES": ["dir::../../rtl/qbtc_pkg.sv", "dir::../../rtl/sha256_core.sv", "dir::../../rtl/qbtc_header.sv", "dir::../../rtl/midstate_engine.sv", "dir::../../rtl/sha256_pipeline.sv", "dir::../../rtl/nonce_generator.sv", "dir::../../rtl/target_comparator.sv", "dir::../../rtl/result_fifo.sv", "dir::../../rtl/miner_core.sv", "dir::../../rtl/miner_core_iter.sv", "dir::../../rtl/uart_rx.sv", "dir::../../rtl/uart_tx.sv", "dir::../../rtl/host_uart.sv", "dir::../../rtl/miner_top.sv", "dir::qbtc_asic_pipe.sv"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 12,
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY_PCT": 45
+}

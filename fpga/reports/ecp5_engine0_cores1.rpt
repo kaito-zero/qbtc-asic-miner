@@ -1,0 +1,21 @@
+
+17. Printing statistics.
+
+=== ulx3s_top ===
+
+   Number of wires:               2169
+   Number of wire bits:          21778
+   Number of public wires:        2169
+   Number of public wire bits:   21778
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8326
+     CCU2C                         308
+     L6MUX21                        34
+     LUT4                         2942
+     PFUMX                         189
+     TRELLIS_DPR16X4                16
+     TRELLIS_FF                   4837
+
+# yosys 0.33, synth_ecp5 -top ulx3s_top, engine=0 cores=1, 28 s

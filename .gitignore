@@ -1,0 +1,7 @@
+simulation/build/
+simulation/logs/
+fpga/*/build/
+__pycache__/
+*.pyc
+*.vcd
+native/softminer/target/

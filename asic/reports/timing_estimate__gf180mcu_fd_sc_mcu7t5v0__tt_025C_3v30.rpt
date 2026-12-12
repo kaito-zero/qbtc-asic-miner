@@ -1,0 +1,5 @@
+round_stage_const  recipe=area  logic delay 24999.40 ps   area incl. registers   55705 um^2
+round_stage_sched  recipe=area  logic delay 26192.55 ps   area incl. registers   82370 um^2
+round_stage_const  recipe=speed logic delay 11317.27 ps   area incl. registers   75976 um^2
+round_stage_sched  recipe=speed logic delay 12467.31 ps   area incl. registers  104375 um^2
+# library gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30; ABC stime, pre-layout, no wire load; delay target for 'speed': 2000 ps; yosys 0.33

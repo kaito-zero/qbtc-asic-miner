@@ -1,0 +1,148 @@
+
+20. Printing statistics.
+
+=== sha256_pipeline ===
+
+   Number of wires:             221538
+   Number of wire bits:         296201
+   Number of public wires:         728
+   Number of public wire bits:   52668
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             280292
+     sky130_fd_sc_hd__a2111o_1       1
+     sky130_fd_sc_hd__a2111oi_2      1
+     sky130_fd_sc_hd__a211o_1       84
+     sky130_fd_sc_hd__a211oi_1     221
+     sky130_fd_sc_hd__a211oi_2      27
+     sky130_fd_sc_hd__a21bo_2        5
+     sky130_fd_sc_hd__a21boi_0    1673
+     sky130_fd_sc_hd__a21boi_1     218
+     sky130_fd_sc_hd__a21boi_2      16
+     sky130_fd_sc_hd__a21boi_4       1
+     sky130_fd_sc_hd__a21o_1      2362
+     sky130_fd_sc_hd__a21oi_1    12114
+     sky130_fd_sc_hd__a21oi_2      270
+     sky130_fd_sc_hd__a21oi_4       25
+     sky130_fd_sc_hd__a221o_1        8
+     sky130_fd_sc_hd__a221oi_1      47
+     sky130_fd_sc_hd__a221oi_2      10
+     sky130_fd_sc_hd__a22o_1        29
+     sky130_fd_sc_hd__a22oi_1      151
+     sky130_fd_sc_hd__a2bb2oi_1      2
+     sky130_fd_sc_hd__a2bb2oi_2      1
+     sky130_fd_sc_hd__a311o_1        1
+     sky130_fd_sc_hd__a311oi_1      45
+     sky130_fd_sc_hd__a31o_1         1
+     sky130_fd_sc_hd__a31o_2       157
+     sky130_fd_sc_hd__a31oi_1     1352
+     sky130_fd_sc_hd__a31oi_2       25
+     sky130_fd_sc_hd__a31oi_4        2
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__a41o_1        36
+     sky130_fd_sc_hd__a41oi_1       75
+     sky130_fd_sc_hd__a41oi_2        1
+     sky130_fd_sc_hd__and2_0       181
+     sky130_fd_sc_hd__and2_1        48
+     sky130_fd_sc_hd__and3_1      1171
+     sky130_fd_sc_hd__and3_4         1
+     sky130_fd_sc_hd__and3b_1       37
+     sky130_fd_sc_hd__buf_1          2
+     sky130_fd_sc_hd__buf_2          7
+     sky130_fd_sc_hd__clkbuf_1      43
+     sky130_fd_sc_hd__dfxtp_1    51063
+     sky130_fd_sc_hd__inv_1      29227
+     sky130_fd_sc_hd__inv_2        194
+     sky130_fd_sc_hd__inv_4          1
+     sky130_fd_sc_hd__lpflow_clkbufkapwr_1     10
+     sky130_fd_sc_hd__lpflow_inputiso0n_1   1607
+     sky130_fd_sc_hd__lpflow_inputiso0p_1      3
+     sky130_fd_sc_hd__lpflow_inputiso1p_1     62
+     sky130_fd_sc_hd__lpflow_isobufsrc_1   1543
+     sky130_fd_sc_hd__lpflow_isobufsrc_2      4
+     sky130_fd_sc_hd__maj3_1      6339
+     sky130_fd_sc_hd__maj3_2        96
+     sky130_fd_sc_hd__mux2_2       815
+     sky130_fd_sc_hd__mux2i_1      369
+     sky130_fd_sc_hd__mux2i_2        2
+     sky130_fd_sc_hd__nand2_1    49478
+     sky130_fd_sc_hd__nand2_2       31
+     sky130_fd_sc_hd__nand2b_1     133
+     sky130_fd_sc_hd__nand3_1    16635
+     sky130_fd_sc_hd__nand3_2      151
+     sky130_fd_sc_hd__nand3_4        7
+     sky130_fd_sc_hd__nand3b_1    2549
+     sky130_fd_sc_hd__nand3b_2       2
+     sky130_fd_sc_hd__nand3b_4       9
+     sky130_fd_sc_hd__nand4_1     3311
+     sky130_fd_sc_hd__nand4_2       54
+     sky130_fd_sc_hd__nor2_1     28124
+     sky130_fd_sc_hd__nor2_2        58
+     sky130_fd_sc_hd__nor2_4         3
+     sky130_fd_sc_hd__nor2b_1        8
+     sky130_fd_sc_hd__nor3_1      1423
+     sky130_fd_sc_hd__nor3_2        14
+     sky130_fd_sc_hd__nor3b_1      184
+     sky130_fd_sc_hd__nor3b_2        8
+     sky130_fd_sc_hd__nor4_1       186
+     sky130_fd_sc_hd__nor4_2         9
+     sky130_fd_sc_hd__nor4b_1        7
+     sky130_fd_sc_hd__o2111a_1     175
+     sky130_fd_sc_hd__o2111ai_1    264
+     sky130_fd_sc_hd__o2111ai_2     32
+     sky130_fd_sc_hd__o211a_1      328
+     sky130_fd_sc_hd__o211ai_1    1057
+     sky130_fd_sc_hd__o211ai_2      26
+     sky130_fd_sc_hd__o211ai_4       5
+     sky130_fd_sc_hd__o21a_1      1190
+     sky130_fd_sc_hd__o21ai_0     8234
+     sky130_fd_sc_hd__o21ai_1     1907
+     sky130_fd_sc_hd__o21ai_2      201
+     sky130_fd_sc_hd__o21ai_4        3
+     sky130_fd_sc_hd__o21ba_2       40
+     sky130_fd_sc_hd__o21bai_1    2353
+     sky130_fd_sc_hd__o21bai_2     140
+     sky130_fd_sc_hd__o21bai_4      11
+     sky130_fd_sc_hd__o221a_2       53
+     sky130_fd_sc_hd__o221ai_1     220
+     sky130_fd_sc_hd__o22a_1         1
+     sky130_fd_sc_hd__o22ai_1      455
+     sky130_fd_sc_hd__o22ai_2       48
+     sky130_fd_sc_hd__o2bb2ai_1    635
+     sky130_fd_sc_hd__o2bb2ai_2     11
+     sky130_fd_sc_hd__o2bb2ai_4      1
+     sky130_fd_sc_hd__o311a_1       10
+     sky130_fd_sc_hd__o311ai_0      96
+     sky130_fd_sc_hd__o311ai_1      20
+     sky130_fd_sc_hd__o311ai_2       1
+     sky130_fd_sc_hd__o311ai_4       1
+     sky130_fd_sc_hd__o31a_1        16
+     sky130_fd_sc_hd__o31ai_1      145
+     sky130_fd_sc_hd__o31ai_2        5
+     sky130_fd_sc_hd__o41ai_1        7
+     sky130_fd_sc_hd__o41ai_2       49
+     sky130_fd_sc_hd__o41ai_4        1
+     sky130_fd_sc_hd__or2_0        104
+     sky130_fd_sc_hd__or2_1        230
+     sky130_fd_sc_hd__or2_2       3066
+     sky130_fd_sc_hd__or3_1        227
+     sky130_fd_sc_hd__or3b_1         2
+     sky130_fd_sc_hd__or3b_2         2
+     sky130_fd_sc_hd__or4_1          1
+     sky130_fd_sc_hd__xnor2_1    18066
+     sky130_fd_sc_hd__xnor2_2       32
+     sky130_fd_sc_hd__xnor3_1     4902
+     sky130_fd_sc_hd__xnor3_2        3
+     sky130_fd_sc_hd__xor2_1     21364
+     sky130_fd_sc_hd__xor2_2        62
+     sky130_fd_sc_hd__xor2_4         3
+     sky130_fd_sc_hd__xor3_1       315
+     sky130_fd_sc_hd__xor3_2         1
+
+   Chip area for module '\sha256_pipeline': 2380599.433600
+
+# longest register-to-register logic delay (ABC stime, pre-layout, no wire load): 3836.18 ps
+# Start-point = pi10397 (\g_b2[61].q_st [110]).  End-point = po5727 ($auto$maccmap.cc:240:synth$36806.Y [31]).
+# recipe=speed (delay target 2000 ps)
+# yosys 0.33, top=sha256_pipeline lib=sky130_fd_sc_hd__tt_025C_1v80 params='', 130 s

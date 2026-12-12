@@ -1,0 +1,5 @@
+round_stage_const  recipe=area  logic delay  5299.78 ps   area incl. registers   36767 um^2
+round_stage_sched  recipe=area  logic delay  5418.73 ps   area incl. registers   54176 um^2
+round_stage_const  recipe=speed logic delay  2858.95 ps   area incl. registers   44385 um^2
+round_stage_sched  recipe=speed logic delay  2973.95 ps   area incl. registers   61636 um^2
+# library sg13g2_stdcell_typ_1p20V_25C; ABC stime, pre-layout, no wire load; delay target for 'speed': 2000 ps; yosys 0.33

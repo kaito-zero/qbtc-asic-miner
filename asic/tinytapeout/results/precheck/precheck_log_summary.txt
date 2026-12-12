@@ -1,0 +1,30 @@
+INFO: PDK_ROOT: <PDK_ROOT>
+INFO: Tech: sky130A
+INFO: using def template ../tech/sky130A/def/tt_block_8x2_pg.def
+INFO: Running magic DRC on tt_submission/tt_um_kaito_qbtc_miner.gds (module=tt_um_kaito_qbtc_miner)
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=20000]
+INFO: Reading tt_submission/tt_um_kaito_qbtc_miner.lef with magic (module=tt_um_kaito_qbtc_miner)
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=20000]
+INFO: Running klayout feol on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout beol on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout offgrid on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout pin_label_purposes_overlapping_drawing on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout zero_area on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running top macro name check...
+INFO: Running forbidden layer check...
+INFO: * Checking met5.drawing - 72/20
+INFO: * Checking met5.pin - 72/16
+INFO: * Checking met5.label - 72/5
+INFO: Running prBoundary check...
+INFO: Running pin check...
+INFO: * gds: tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: * lef: tt_submission/tt_um_kaito_qbtc_miner.lef
+INFO: * template_def: ../tech/sky130A/def/tt_block_8x2_pg.def
+INFO: * toplevel: tt_um_kaito_qbtc_miner
+INFO: * uses_vapwr: False
+INFO: Running klayout nwell_urpm on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout nwell_hvtp on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout nwell_lvtn on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running klayout special_cl on tt_submission/tt_um_kaito_qbtc_miner.gds
+INFO: Running Verilog syntax check on tt_submission/tt_um_kaito_qbtc_miner.v
+INFO: Precheck passed for tt_submission/tt_um_kaito_qbtc_miner.gds! 🎉

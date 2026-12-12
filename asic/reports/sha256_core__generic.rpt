@@ -1,0 +1,29 @@
+
+17. Printing statistics.
+
+=== sha256_core ===
+
+   Number of wires:               5064
+   Number of wire bits:           7702
+   Number of public wires:          16
+   Number of public wire bits:    2126
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6642
+     $_ANDNOT_                     895
+     $_AND_                        195
+     $_DFFE_PP_                   1280
+     $_DFF_P_                       32
+     $_MUX_                       1139
+     $_NAND_                       241
+     $_NOR_                        663
+     $_NOT_                        132
+     $_ORNOT_                       47
+     $_OR_                         564
+     $_SDFFE_PN0P_                   8
+     $_SDFF_PN0_                     1
+     $_XNOR_                       685
+     $_XOR_                        760
+
+# yosys 0.33, top=sha256_core lib=generic params='', 16 s

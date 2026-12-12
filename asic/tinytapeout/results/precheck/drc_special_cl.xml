@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>SKY130 DRC runset</description>
+ <original-file/>
+ <generator>drc: script='tech-files/sky130_special_cl.drc'</generator>
+ <top-cell>tt_um_kaito_qbtc_miner</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>hvi.width</name>
+   <description>hvi.width: min. hvi width 0.84um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>hvntm.space</name>
+   <description>hvntm.space: min. spacing of hvntm (minus ptap + 0.185um) 0.7um</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>cfom.width</name>
+   <description>cfom (diff + tap) width &lt; 0.17um</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>tt_um_kaito_qbtc_miner</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items>
+ </items>
+</report-database>

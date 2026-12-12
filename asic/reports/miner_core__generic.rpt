@@ -1,0 +1,33 @@
+
+17. Printing statistics.
+
+=== miner_core ===
+
+   Number of wires:             198813
+   Number of wire bits:         277985
+   Number of public wires:         766
+   Number of public wire bits:   56591
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             261803
+     $_ANDNOT_                   44528
+     $_AND_                      12020
+     $_DFFE_PP_                   3712
+     $_DFF_P_                    50979
+     $_MUX_                       6076
+     $_NAND_                      1778
+     $_NOR_                      23625
+     $_NOT_                       5783
+     $_ORNOT_                     6633
+     $_OR_                       25658
+     $_SDFFCE_PP0P_                 95
+     $_SDFFCE_PP1P_                  1
+     $_SDFFE_PN0P_                  49
+     $_SDFFE_PP0P_                  50
+     $_SDFF_PN0_                     8
+     $_SDFF_PP0_                   120
+     $_XNOR_                     36564
+     $_XOR_                      44124
+
+# yosys 0.33, top=miner_core lib=generic params='', 109 s

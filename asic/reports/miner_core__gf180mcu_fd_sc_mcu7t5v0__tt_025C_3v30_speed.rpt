@@ -1,0 +1,106 @@
+
+20. Printing statistics.
+
+=== miner_core ===
+
+   Number of wires:             324961
+   Number of wire bits:         403540
+   Number of public wires:         765
+   Number of public wire bits:   56590
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             387663
+     gf180mcu_fd_sc_mcu7t5v0__and2_1  14305
+     gf180mcu_fd_sc_mcu7t5v0__and2_2    135
+     gf180mcu_fd_sc_mcu7t5v0__and2_4      1
+     gf180mcu_fd_sc_mcu7t5v0__and3_1   1975
+     gf180mcu_fd_sc_mcu7t5v0__and3_2    116
+     gf180mcu_fd_sc_mcu7t5v0__and4_1    477
+     gf180mcu_fd_sc_mcu7t5v0__and4_2     35
+     gf180mcu_fd_sc_mcu7t5v0__and4_4      1
+     gf180mcu_fd_sc_mcu7t5v0__aoi211_1    640
+     gf180mcu_fd_sc_mcu7t5v0__aoi211_2    171
+     gf180mcu_fd_sc_mcu7t5v0__aoi211_4     22
+     gf180mcu_fd_sc_mcu7t5v0__aoi21_1  18709
+     gf180mcu_fd_sc_mcu7t5v0__aoi21_2   1035
+     gf180mcu_fd_sc_mcu7t5v0__aoi21_4     81
+     gf180mcu_fd_sc_mcu7t5v0__aoi221_1    593
+     gf180mcu_fd_sc_mcu7t5v0__aoi221_2     59
+     gf180mcu_fd_sc_mcu7t5v0__aoi221_4     14
+     gf180mcu_fd_sc_mcu7t5v0__aoi22_1    157
+     gf180mcu_fd_sc_mcu7t5v0__aoi22_2      7
+     gf180mcu_fd_sc_mcu7t5v0__buf_1    905
+     gf180mcu_fd_sc_mcu7t5v0__buf_4      1
+     gf180mcu_fd_sc_mcu7t5v0__clkbuf_1     18
+     gf180mcu_fd_sc_mcu7t5v0__clkinv_1  51419
+     gf180mcu_fd_sc_mcu7t5v0__clkinv_2     54
+     gf180mcu_fd_sc_mcu7t5v0__clkinv_3     14
+     gf180mcu_fd_sc_mcu7t5v0__clkinv_4      2
+     gf180mcu_fd_sc_mcu7t5v0__clkinv_8      1
+     gf180mcu_fd_sc_mcu7t5v0__dffq_1  55014
+     gf180mcu_fd_sc_mcu7t5v0__inv_1   1923
+     gf180mcu_fd_sc_mcu7t5v0__inv_12      3
+     gf180mcu_fd_sc_mcu7t5v0__inv_16      4
+     gf180mcu_fd_sc_mcu7t5v0__inv_2    874
+     gf180mcu_fd_sc_mcu7t5v0__inv_3    512
+     gf180mcu_fd_sc_mcu7t5v0__inv_4     59
+     gf180mcu_fd_sc_mcu7t5v0__inv_8     23
+     gf180mcu_fd_sc_mcu7t5v0__mux2_1   2551
+     gf180mcu_fd_sc_mcu7t5v0__mux2_2     19
+     gf180mcu_fd_sc_mcu7t5v0__nand2_1 107652
+     gf180mcu_fd_sc_mcu7t5v0__nand2_2    453
+     gf180mcu_fd_sc_mcu7t5v0__nand2_4      8
+     gf180mcu_fd_sc_mcu7t5v0__nand3_1  24241
+     gf180mcu_fd_sc_mcu7t5v0__nand3_2    754
+     gf180mcu_fd_sc_mcu7t5v0__nand3_4     28
+     gf180mcu_fd_sc_mcu7t5v0__nand4_1   2020
+     gf180mcu_fd_sc_mcu7t5v0__nand4_2    118
+     gf180mcu_fd_sc_mcu7t5v0__nand4_4     14
+     gf180mcu_fd_sc_mcu7t5v0__nor2_1  24432
+     gf180mcu_fd_sc_mcu7t5v0__nor2_2    387
+     gf180mcu_fd_sc_mcu7t5v0__nor2_4      4
+     gf180mcu_fd_sc_mcu7t5v0__nor3_1   5230
+     gf180mcu_fd_sc_mcu7t5v0__nor3_2    354
+     gf180mcu_fd_sc_mcu7t5v0__nor3_4     21
+     gf180mcu_fd_sc_mcu7t5v0__nor4_1    285
+     gf180mcu_fd_sc_mcu7t5v0__nor4_2    122
+     gf180mcu_fd_sc_mcu7t5v0__nor4_4     10
+     gf180mcu_fd_sc_mcu7t5v0__oai211_1   2283
+     gf180mcu_fd_sc_mcu7t5v0__oai211_2    151
+     gf180mcu_fd_sc_mcu7t5v0__oai211_4     19
+     gf180mcu_fd_sc_mcu7t5v0__oai21_1  31158
+     gf180mcu_fd_sc_mcu7t5v0__oai21_2    548
+     gf180mcu_fd_sc_mcu7t5v0__oai21_4     88
+     gf180mcu_fd_sc_mcu7t5v0__oai221_1    479
+     gf180mcu_fd_sc_mcu7t5v0__oai221_2     39
+     gf180mcu_fd_sc_mcu7t5v0__oai221_4      7
+     gf180mcu_fd_sc_mcu7t5v0__oai22_1    256
+     gf180mcu_fd_sc_mcu7t5v0__oai22_2      5
+     gf180mcu_fd_sc_mcu7t5v0__oai22_4      1
+     gf180mcu_fd_sc_mcu7t5v0__oai31_1    559
+     gf180mcu_fd_sc_mcu7t5v0__oai31_2     36
+     gf180mcu_fd_sc_mcu7t5v0__oai31_4      2
+     gf180mcu_fd_sc_mcu7t5v0__oai32_1      9
+     gf180mcu_fd_sc_mcu7t5v0__or2_1  18193
+     gf180mcu_fd_sc_mcu7t5v0__or2_2    482
+     gf180mcu_fd_sc_mcu7t5v0__or2_4      3
+     gf180mcu_fd_sc_mcu7t5v0__or3_1   5476
+     gf180mcu_fd_sc_mcu7t5v0__or3_2    582
+     gf180mcu_fd_sc_mcu7t5v0__or4_1     56
+     gf180mcu_fd_sc_mcu7t5v0__or4_2     16
+     gf180mcu_fd_sc_mcu7t5v0__xnor2_1    765
+     gf180mcu_fd_sc_mcu7t5v0__xnor3_1   7014
+     gf180mcu_fd_sc_mcu7t5v0__xnor3_2      8
+     gf180mcu_fd_sc_mcu7t5v0__xnor3_4     14
+     gf180mcu_fd_sc_mcu7t5v0__xor2_1    972
+     gf180mcu_fd_sc_mcu7t5v0__xor2_2     11
+     gf180mcu_fd_sc_mcu7t5v0__xor3_1    364
+     gf180mcu_fd_sc_mcu7t5v0__xor3_2      5
+
+   Chip area for module '\miner_core': 8446969.350371
+
+# longest register-to-register logic delay (ABC stime, pre-layout, no wire load): 13145.97 ps
+# Start-point = pi22934 (\u_pipe.g_b2[14].q_st [108]).  End-point = po6083 ($auto$maccmap.cc:240:synth$105542.Y [29]).
+# recipe=speed (delay target 2000 ps)
+# yosys 0.33, top=miner_core lib=gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30 params='', 145 s

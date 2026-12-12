@@ -1,0 +1,5 @@
+round_stage_const  recipe=area  logic delay 13261.17 ps   area incl. registers   17193 um^2
+round_stage_sched  recipe=area  logic delay 12499.57 ps   area incl. registers   25602 um^2
+round_stage_const  recipe=speed logic delay  3419.40 ps   area incl. registers   21043 um^2
+round_stage_sched  recipe=speed logic delay  3591.22 ps   area incl. registers   29937 um^2
+# library sky130_fd_sc_hd__tt_025C_1v80; ABC stime, pre-layout, no wire load; delay target for 'speed': 2000 ps; yosys 0.33

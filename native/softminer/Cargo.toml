@@ -1,0 +1,16 @@
+[package]
+name = "qbtc-softminer"
+version = "0.1.0"
+edition = "2021"
+description = "Multi-threaded CPU stand-in for the QBTC miner hardware (same byte protocol as rtl/host_uart.sv)"
+license = "MIT"
+
+[dependencies]
+# sha2 picks the SHA-NI / ARMv8 SHA2 instructions at run time when the CPU has them.
+sha2 = { version = "0.10", features = ["compress"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

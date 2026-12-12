@@ -1,0 +1,9 @@
+{
+  "//": "UNTESTED DRAFT - written without access to LibreLane. Check every key against the LibreLane variable reference before the first run.",
+  "DESIGN_NAME": "qbtc_asic_iter",
+  "VERILOG_FILES": ["dir::../../rtl/qbtc_pkg.sv", "dir::../../rtl/sha256_core.sv", "dir::../../rtl/qbtc_header.sv", "dir::../../rtl/midstate_engine.sv", "dir::../../rtl/sha256_pipeline.sv", "dir::../../rtl/nonce_generator.sv", "dir::../../rtl/target_comparator.sv", "dir::../../rtl/result_fifo.sv", "dir::../../rtl/miner_core.sv", "dir::../../rtl/miner_core_iter.sv", "dir::../../rtl/uart_rx.sv", "dir::../../rtl/uart_tx.sv", "dir::../../rtl/host_uart.sv", "dir::../../rtl/miner_top.sv", "dir::qbtc_asic_iter.sv"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 50
+}

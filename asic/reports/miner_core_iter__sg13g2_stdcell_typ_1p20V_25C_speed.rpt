@@ -1,0 +1,53 @@
+
+20. Printing statistics.
+
+=== miner_core_iter ===
+
+   Number of wires:              13775
+   Number of wire bits:          16980
+   Number of public wires:          31
+   Number of public wire bits:    3205
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              15728
+     sg13g2_a21o_1                  84
+     sg13g2_a21oi_1               1487
+     sg13g2_a21oi_2                 16
+     sg13g2_a221oi_1               145
+     sg13g2_a22oi_1                186
+     sg13g2_and2_1                 585
+     sg13g2_and3_1                   9
+     sg13g2_and4_1                   2
+     sg13g2_buf_1                  745
+     sg13g2_buf_4                    1
+     sg13g2_dfrbpq_1              1951
+     sg13g2_inv_1                 1529
+     sg13g2_inv_2                    7
+     sg13g2_inv_4                    1
+     sg13g2_mux2_1                 377
+     sg13g2_nand2_1               2433
+     sg13g2_nand2_2                 16
+     sg13g2_nand2b_1                68
+     sg13g2_nand2b_2                 1
+     sg13g2_nand3_1                261
+     sg13g2_nand3b_1                34
+     sg13g2_nand4_1                 54
+     sg13g2_nor2_1                1205
+     sg13g2_nor2_2                   3
+     sg13g2_nor2b_1                211
+     sg13g2_nor3_1                 341
+     sg13g2_nor3_2                   8
+     sg13g2_nor4_1                  45
+     sg13g2_nor4_2                   2
+     sg13g2_o21ai_1               2641
+     sg13g2_or4_1                    3
+     sg13g2_xnor2_1               1124
+     sg13g2_xor2_1                 153
+
+   Chip area for module '\miner_core_iter': 219424.690800
+
+# longest register-to-register logic delay (ABC stime, pre-layout, no wire load): 3246.83 ps
+# Start-point = pi1978 (\u_core.st [5]).  End-point = po619 ($auto$rtlil.cc:2609:MuxGate$34928).
+# recipe=speed (delay target 2000 ps)
+# yosys 0.33, top=miner_core_iter lib=sg13g2_stdcell_typ_1p20V_25C params='', 18 s

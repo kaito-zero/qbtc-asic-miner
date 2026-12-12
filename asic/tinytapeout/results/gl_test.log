@@ -1,0 +1,27 @@
+rm -f results.xml
+mkdir -p sim_build/gl
+/usr/bin/iverilog -o sim_build/gl/sim.vvp -s tb -g2012 -DGL_TEST -DFUNCTIONAL -DUSE_POWER_PINS -DSIM -DUNIT_DELAY=#1 -I./asic/tinytapeout/project/test/../src -g2012 -f sim_build/gl/cmds.f  ~/eda/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v ~/eda/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v ./asic/tinytapeout/project/test/gate_level_netlist.v ./asic/tinytapeout/project/test/tb.v
+/usr/local/lib/python3.13/dist-packages/cocotb_tools/makefiles/simulators/Makefile.icarus:68: Using PLUSARGS is deprecated, please use COCOTB_PLUSARGS instead.
+rm -f results.xml
+COCOTB_TEST_MODULES=test COCOTB_TESTCASE=  COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog       \
+	 /usr/bin/vvp -m /usr/local/lib/python3.13/dist-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/gl/sim.vvp -fst  +nodump 
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/usr/local/lib/libpython3.13.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/usr/local/lib/python3.13/dist-packages/cocotb/simulator.cpython-313-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.13.8 interpreter at /usr/local/bin/python3.13
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1797007897
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /usr/local/lib/python3.13/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test.test_genesis_block (1/1)
+1300780.00ns INFO     cocotb.tb                          INFO: protocol 1, engine 0, 1 core(s)
+14838380.00ns INFO     cocotb.tb                          FOUND nonce 6759977, sha256 00000039ed259365a978de048e4c3d22a75e07573035e00ef4d0f1ea1b934402
+16138780.00ns INFO     cocotb.tb                          STATUS: 866 hashes since the job was loaded
+17439380.00ns INFO     cocotb.regression                  test.test_genesis_block passed
+17439380.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test.test_genesis_block        PASS    17439380.00        1975.32       8828.66  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0           17439380.00        1975.32       8828.65  **
+                                                        **************************************************************************************

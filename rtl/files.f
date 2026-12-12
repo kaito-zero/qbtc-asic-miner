@@ -1,0 +1,14 @@
+rtl/qbtc_pkg.sv
+rtl/sha256_core.sv
+rtl/qbtc_header.sv
+rtl/midstate_engine.sv
+rtl/sha256_pipeline.sv
+rtl/nonce_generator.sv
+rtl/target_comparator.sv
+rtl/result_fifo.sv
+rtl/miner_core.sv
+rtl/miner_core_iter.sv
+rtl/uart_rx.sv
+rtl/uart_tx.sv
+rtl/host_uart.sv
+rtl/miner_top.sv

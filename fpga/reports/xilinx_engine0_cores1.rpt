@@ -1,0 +1,31 @@
+
+17. Printing statistics.
+
+=== arty_top ===
+
+   Number of wires:               1674
+   Number of wire bits:          21295
+   Number of public wires:         223
+   Number of public wire bits:   16286
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7971
+     BUFG                            2
+     CARRY4                        152
+     FDCE                            2
+     FDRE                         4823
+     FDSE                           16
+     IBUF                            3
+     INV                            50
+     LUT2                          578
+     LUT3                          987
+     LUT4                          782
+     LUT5                          143
+     LUT6                          407
+     MUXF7                           7
+     MUXF8                           3
+     OBUF                            5
+     RAM32M                         11
+
+# yosys 0.33, synth_xilinx -family xc7 -top arty_top -flatten, engine=0 cores=1, 32 s

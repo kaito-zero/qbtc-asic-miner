@@ -1,0 +1,88 @@
+
+21. Printing statistics.
+
+=== miner_top ===
+
+   Number of wires:             139762
+   Number of wire bits:         220135
+   Number of public wires:         815
+   Number of public wire bits:   58432
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:             204277
+     sky130_fd_sc_hd__a2111oi_0      2
+     sky130_fd_sc_hd__a211o_1        2
+     sky130_fd_sc_hd__a211oi_1      14
+     sky130_fd_sc_hd__a21bo_1      115
+     sky130_fd_sc_hd__a21boi_0      70
+     sky130_fd_sc_hd__a21o_1      1431
+     sky130_fd_sc_hd__a21oi_1     4052
+     sky130_fd_sc_hd__a221o_1        2
+     sky130_fd_sc_hd__a221oi_1      54
+     sky130_fd_sc_hd__a22o_1         7
+     sky130_fd_sc_hd__a22oi_1       42
+     sky130_fd_sc_hd__a311o_1        2
+     sky130_fd_sc_hd__a311oi_1       3
+     sky130_fd_sc_hd__a31o_1         5
+     sky130_fd_sc_hd__a31oi_1     1172
+     sky130_fd_sc_hd__a32o_1        28
+     sky130_fd_sc_hd__a32oi_1        4
+     sky130_fd_sc_hd__a41oi_1        3
+     sky130_fd_sc_hd__and2_0      3894
+     sky130_fd_sc_hd__and3_1       515
+     sky130_fd_sc_hd__and4_1         6
+     sky130_fd_sc_hd__and4b_1        2
+     sky130_fd_sc_hd__clkinv_1    5092
+     sky130_fd_sc_hd__dfrtp_1        2
+     sky130_fd_sc_hd__dfxtp_1    56878
+     sky130_fd_sc_hd__lpflow_inputiso1p_1   1089
+     sky130_fd_sc_hd__lpflow_isobufsrc_1   2118
+     sky130_fd_sc_hd__maj3_1     15736
+     sky130_fd_sc_hd__mux2_1      2327
+     sky130_fd_sc_hd__mux2i_1     3405
+     sky130_fd_sc_hd__mux4_2       129
+     sky130_fd_sc_hd__nand2_1    14092
+     sky130_fd_sc_hd__nand2b_1    1862
+     sky130_fd_sc_hd__nand3_1     1687
+     sky130_fd_sc_hd__nand3b_1      13
+     sky130_fd_sc_hd__nand4_1       17
+     sky130_fd_sc_hd__nand4b_1      10
+     sky130_fd_sc_hd__nand4bb_1     17
+     sky130_fd_sc_hd__nor2_1     11076
+     sky130_fd_sc_hd__nor2b_1      926
+     sky130_fd_sc_hd__nor3_1      1509
+     sky130_fd_sc_hd__nor3b_1      162
+     sky130_fd_sc_hd__nor4_1        11
+     sky130_fd_sc_hd__nor4b_1       10
+     sky130_fd_sc_hd__nor4bb_1       8
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1      1
+     sky130_fd_sc_hd__o211a_1        3
+     sky130_fd_sc_hd__o211ai_1      90
+     sky130_fd_sc_hd__o21a_1      1286
+     sky130_fd_sc_hd__o21ai_0     6642
+     sky130_fd_sc_hd__o21ba_1       38
+     sky130_fd_sc_hd__o21bai_1    1366
+     sky130_fd_sc_hd__o221a_1        4
+     sky130_fd_sc_hd__o221ai_1       6
+     sky130_fd_sc_hd__o22a_1        12
+     sky130_fd_sc_hd__o22ai_1       18
+     sky130_fd_sc_hd__o311ai_0       6
+     sky130_fd_sc_hd__o31a_1        11
+     sky130_fd_sc_hd__o31ai_1       25
+     sky130_fd_sc_hd__o32a_1        37
+     sky130_fd_sc_hd__o32ai_1       15
+     sky130_fd_sc_hd__o41ai_1        1
+     sky130_fd_sc_hd__or3_1       1709
+     sky130_fd_sc_hd__or3b_1         6
+     sky130_fd_sc_hd__or4_1          2
+     sky130_fd_sc_hd__or4b_1         7
+     sky130_fd_sc_hd__xnor2_1    41966
+     sky130_fd_sc_hd__xnor3_1      894
+     sky130_fd_sc_hd__xor2_1     19717
+     sky130_fd_sc_hd__xor3_1       813
+
+   Chip area for module '\miner_top': 2243506.700801
+
+# yosys 0.33, top=miner_top lib=sky130_fd_sc_hd__tt_025C_1v80 params='ENGINE=1 NUM_CORES=1', 149 s
